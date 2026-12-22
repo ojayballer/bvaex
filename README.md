@@ -10,11 +10,10 @@ Full writeup here: [Convolutional Beta VAE from Scratch in JAX](https://ojayball
 
 ## Results
 
-Evaluated on 1,000 held out images.
+PSNR is measured on the first 1,000 CelebA images, which were also in the training set. The two losses are from the end of training.
 
 | Metric | Value |
 |--------|-------|
-| SSIM | 0.9364 |
 | PSNR | 22.49 dB |
 | Final Reconstruction Loss | 95.38 |
 | Final KL Divergence | 110.14 |
